@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liquidación de Sueldos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Liquidación de Sueldos</h1>
+
+    <section class="busqueda">
+
+        <h2>Buscar Empleado</h2>
+
+        <input type="text" id="nombreBuscar" placeholder="Ingrese nombre"> //input es un elemento de formulario que permite al usuario ingresar datos. En este caso, se utiliza para que el usuario ingrese el nombre del empleado que desea buscar. El atributo type="text" indica que es un campo de texto, y el atributo placeholder proporciona un texto de sugerencia dentro del campo.
+    
+        <button onclick="buscarEmpleado()">
+            Buscar
+        </button>
+
+        <div id="resultadoBusqueda"></div>
+
+    </section>
+
+    <section>
+
+        <h2>Liquidación de Todos los Empleados</h2>
+
+        <table id="tablaEmpleados">
+
+            <thead>
+                <tr>
+                    <th>Empleado</th>
+                    <th>Categoría</th>
+                    <th>Antigüedad</th>
+                    <th>Bruto</th>
+                    <th>Jubilación</th>
+                    <th>Sindicato</th>
+                    <th>Obra Social</th>
+                    <th>Premio</th>
+                    <th>Neto</th>
+                </tr>
+            </thead> //thead sirve para definir el encabezado de una tabla en HTML. Contiene una fila (tr) con varias celdas de encabezado (th) que representan los títulos de las columnas de la tabla.
+
+            <tbody></tbody>
+
+        </table>
+
+    </section>
+
+    <section>
+
+        <h2>Reportes</h2>
+
+        <div id="reportes"></div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
